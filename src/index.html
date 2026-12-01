@@ -3,30 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parvis IA - Contenido Promocional</title>
+    <title>Parvis IA | Asistente Academico Inteligente</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #38bdf8;
+            margin-bottom: 1rem;
+        }
+        header p {
+            max-width: 700px;
+            margin: 0 auto 1.2rem auto;
+            color: #cbd5e1;
+            font-size: 1.1rem;
+        }
+        .btn-cta {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.9rem 2rem;
+            background-color: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+        .btn-cta:hover {
+            background-color: #7dd3fc;
+        }
+        .banner-container {
+            max-width: 900px;
+            margin: 2.5rem auto 0 auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+        .banner-container img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+        main {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        .section-box {
+            background-color: #1e293b;
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin-bottom: 2.5rem;
+            border: 1px solid #334155;
+        }
+        .section-box h2 {
+            color: #38bdf8;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .card {
+            background-color: #0f172a;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+        }
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 0.5rem;
+        }
+        footer {
+            background-color: #020617;
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+            color: #94a3b8;
+        }
+        footer h2 {
+            color: #f8fafc;
+            margin-bottom: 1rem;
+        }
+        footer p {
+            margin-bottom: 0.4rem;
+        }
+    </style>
 </head>
 <body>
     <header>
         <h1>Parvis IA: Estudia de forma mas inteligente, no mas dificil</h1>
         <p>Transforma tus apuntes desordenados en guias de estudio estructuradas, resumenes claros y cuestionarios interactivos en segundos.</p>
         <p><strong>Te invitamos a descubrir una nueva manera de preparar tus examenes y dominar tus materias.</strong></p>
-        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80" alt="Banner de estudiante utilizando tecnologia" width="100%">
+        <a href="#contacto" class="btn-cta">Comienza ahora</a>
+
+        <div class="banner-container">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80" alt="Banner de estudiante utilizando tecnologia">
+        </div>
     </header>
 
     <main>
-        <section>
+        <section class="section-box">
             <h2>Por que utilizar Parvis IA</h2>
             <p>Durante el cuatrimestre, acumular informacion de distintas clases puede resultar abrumador. Parvis IA automatiza la organizacion y sintesis de tus materiales para que dediques tu energia a comprender los temas realmente importantes.</p>
         </section>
 
-        <section>
-            <h2>Beneficios principales</h2>
-            <ul>
-                <li><strong>Ahorro de tiempo:</strong> Genera resumenes ejecutivos de lecturas largas en cuestion de segundos.</li>
-                <li><strong>Aprendizaje activo:</strong> Crea examenes de practica personalizados basados en tus propios apuntes.</li>
-                <li><strong>Organizacion centralizada:</strong> Mantiene todas tus materias, fechas clave y recursos en un solo lugar.</li>
-            </ul>
+        <section class="section-box">
+            <h2>Beneficios para nuestros usuarios</h2>
+            <div class="benefits-grid">
+                <div class="card">
+                    <h3>Ahorro de tiempo</h3>
+                    <p>Genera resumenes ejecutivos de lecturas largas y presentaciones en cuestion de segundos.</p>
+                </div>
+                <div class="card">
+                    <h3>Aprendizaje activo</h3>
+                    <p>Crea examenes de practica personalizados basados directamente en tus propios apuntes.</p>
+                </div>
+                <div class="card">
+                    <h3>Organizacion total</h3>
+                    <p>Mantiene todas tus materias, fechas de entrega y recursos academicos en un solo lugar.</p>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer id="contacto">
+        <h2>Contacto</h2>
+        <p>Correo: contacto@parvisia-edu.com</p>
+        <p>Telefono: +52 (618) 123-4567</p>
+        <p>Ubicacion: Durango, Dgo., Mexico</p>
+    </footer>
 </body>
 </html>
