@@ -1,0 +1,4 @@
+Nombre del proyecto: StudyFlow IA
+Problema: Los estudiantes pierden tiempo organizando apuntes dispersos y preparando guias de estudio manualmente.
+Objetivo: Centralizar apuntes y generar resumenes o cuestionarios de practica automaticamente mediante inteligencia artificial.
+Descripcion: Aplicacion web y movil disenada para optimizar el aprendizaje universitario mediante herramientas de estudio asistido.
